@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="app"> </div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+    <script type="text/babel">
+        const text = {
+            Text: 'Photo'
+        }
+        const CS = {
+            Image: '1.jpg',
+            Descriere: 'Counter-Strike (CS) — це популярна командна онлайн-гра у жанрі шутера від першої особи. Гравці діляться на дві команди — терористів і спецпризначенців — та виконують завдання: встановити або знешкодити бомбу, врятувати заручників чи знищити суперників. Гра відома динамічним геймплеєм, тактикою, командною роботою й кіберспортивними турнірами.'
+        }
+        const Valo = {
+            Image: 'images.jpg',
+            Descriere: 'Valorant — це командний тактичний шутер від Riot Games. У грі змагаються дві команди по 5 гравців: одна встановлює бомбу (Spike), інша — захищає та знешкоджує її. Особливість Valorant — поєднання точної стрільби з унікальними здібностями агентів, які мають різні ролі: дуелянти, ініціатори, контролери й стражі. Гра вимагає тактики, командної взаємодії та швидкої реакції.'
+        }
+        const Rust = {
+            Image: 'Rust.webp',
+            Descriere: 'Rust — це онлайн-гра у жанрі виживання з відкритим світом. Гравець починає майже без нічого і повинен добувати ресурси, будувати базу, створювати зброю та захищатися від інших гравців і небезпек природи. У Rust важливі стратегія, взаємодія з людьми, крафт предметів і постійна боротьба за виживання в жорстокому світі.'
+        }
+        const StyleObj = {
+            display: 'flex',
+            justifyContent: 'space-between',
+            color: 'black',
+            marginLeft: '10px'
+        };
+        const StyCard = {
+            display: 'inline-block',
+            justifyContent: 'centre',
+            backgroundColor: '#ba5536',
+            width: '500px',
+            borderRadius: '20px'
+        }
+        const styleImg = {
+            width: '500px',
+            height: '300px',
+            borderRadius: '20px'
+
+        }
+        const text1 = {
+            textAlign: 'center'
+        }
+
+        const div = document.getElementById("app");
+
+        const Root = ReactDOM.createRoot(div);
+
+        Root.render(
+            <div style={text1}>
+                <h1>{text.Text}</h1>
+                <div style={StyleObj}>
+                    <div style={StyCard}>
+                        <img src={CS.Image} style={styleImg} />
+                        <p>{CS.Descriere}</p>
+                    </div>
+                    <div style={StyCard}>
+                        <img src={Valo.Image} style={styleImg} />
+                        <p>{Valo.Descriere}</p>
+                    </div>
+                    <div style={StyCard}>
+                        <img src={Rust.Image} style={styleImg} />
+                        <p>{Rust.Descriere}</p>
+                    </div>
+                </div>
+            </div>
+        )
+
+    </script>
+</body>
+
+</html>
